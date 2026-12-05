@@ -318,16 +318,7 @@ npm run build
 php artisan serve
 ```
 
-Aplikasi dapat diakses di <http://127.0.0.1:8000>.
-
-### Akun Demo (dari Seeder)
-
-| Peran | Email | Kata Sandi |
-|---|---|---|
-| Bidan | `bidan@evi.id` | `password123` |
-| Asisten | `asisten@evi.id` | `password123` |
-
-> **Penting:** segera ubah kata sandi akun demo setelah instalasi, terutama pada lingkungan produksi.
+Aplikasi dapat diakses di <http://127.0.0.1:8000>. Akun pengguna dibuat melalui seeder; segera ubah kata sandi bawaan setelah instalasi, terutama pada lingkungan produksi.
 
 ---
 
